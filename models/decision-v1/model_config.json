@@ -1,0 +1,21 @@
+{
+  "format_version": 1,
+  "model_type": "decision",
+  "embedding_dim": 16,
+  "attention_dim": 16,
+  "ffn_hidden_dim": 64,
+  "max_length": 128,
+  "labels": [
+    "developer",
+    "tester",
+    "ui_ux",
+    "hr",
+    "other"
+  ],
+  "model_version": "decision-v1",
+  "review_rules": {
+    "min_confidence": 0.6,
+    "min_margin": 0.2,
+    "max_unknown_ratio": 0.5
+  }
+}

@@ -1,0 +1,124 @@
+{"text": "full time software developer jobs in Madurai above 30000", "intent": "job_search", "tokens": ["full", "time", "software", "developer", "jobs", "in", "madurai", "above", "30000"], "tags": ["B-JOB_TYPE", "I-JOB_TYPE", "B-ROLE", "I-ROLE", "O", "O", "B-LOCATION", "O", "B-SALARY"]}
+{"text": "software developer jobs", "intent": "job_search", "tokens": ["software", "developer", "jobs"], "tags": ["B-ROLE", "I-ROLE", "O"]}
+{"text": "remote react developer jobs", "intent": "job_search", "tokens": ["remote", "react", "developer", "jobs"], "tags": ["B-WORK_MODE", "B-ROLE", "I-ROLE", "O"]}
+{"text": "part time accountant jobs in Chennai", "intent": "job_search", "tokens": ["part", "time", "accountant", "jobs", "in", "chennai"], "tags": ["B-JOB_TYPE", "I-JOB_TYPE", "B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "data analyst jobs in Bangalore", "intent": "job_search", "tokens": ["data", "analyst", "jobs", "in", "bangalore"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "python developer work from home", "intent": "job_search", "tokens": ["python", "developer", "work", "from", "home"], "tags": ["B-ROLE", "I-ROLE", "B-WORK_MODE", "I-WORK_MODE", "I-WORK_MODE"]}
+{"text": "find java developer jobs in Hyderabad", "intent": "job_search", "tokens": ["find", "java", "developer", "jobs", "in", "hyderabad"], "tags": ["O", "B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "internship for graphic designer", "intent": "job_search", "tokens": ["internship", "for", "graphic", "designer"], "tags": ["B-JOB_TYPE", "O", "B-ROLE", "I-ROLE"]}
+{"text": "teacher jobs in Madurai with salary 20000", "intent": "job_search", "tokens": ["teacher", "jobs", "in", "madurai", "with", "salary", "20000"], "tags": ["B-ROLE", "O", "O", "B-LOCATION", "O", "O", "B-SALARY"]}
+{"text": "driver jobs in Chennai", "intent": "job_search", "tokens": ["driver", "jobs", "in", "chennai"], "tags": ["B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "nurse vacancy in Kochi", "intent": "job_search", "tokens": ["nurse", "vacancy", "in", "kochi"], "tags": ["B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "hybrid data analyst jobs in Pune", "intent": "job_search", "tokens": ["hybrid", "data", "analyst", "jobs", "in", "pune"], "tags": ["B-WORK_MODE", "B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "show me sales executive jobs in Mumbai", "intent": "job_search", "tokens": ["show", "me", "sales", "executive", "jobs", "in", "mumbai"], "tags": ["O", "O", "B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "freelance content writer jobs", "intent": "job_search", "tokens": ["freelance", "content", "writer", "jobs"], "tags": ["B-JOB_TYPE", "B-ROLE", "I-ROLE", "O"]}
+{"text": "electrician jobs near Madurai", "intent": "job_search", "tokens": ["electrician", "jobs", "near", "madurai"], "tags": ["B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "receptionist jobs in Delhi above 15000", "intent": "job_search", "tokens": ["receptionist", "jobs", "in", "delhi", "above", "15000"], "tags": ["B-ROLE", "O", "O", "B-LOCATION", "O", "B-SALARY"]}
+{"text": "marketing manager jobs paying 5 lakh", "intent": "job_search", "tokens": ["marketing", "manager", "jobs", "paying", "5", "lakh"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-SALARY", "I-SALARY"]}
+{"text": "hr executive jobs in Bangalore", "intent": "job_search", "tokens": ["hr", "executive", "jobs", "in", "bangalore"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "civil engineer jobs in Chennai", "intent": "job_search", "tokens": ["civil", "engineer", "jobs", "in", "chennai"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "remote jobs", "intent": "job_search", "tokens": ["remote", "jobs"], "tags": ["B-WORK_MODE", "O"]}
+{"text": "part time jobs in Madurai", "intent": "job_search", "tokens": ["part", "time", "jobs", "in", "madurai"], "tags": ["B-JOB_TYPE", "I-JOB_TYPE", "O", "O", "B-LOCATION"]}
+{"text": "full time jobs in Pune", "intent": "job_search", "tokens": ["full", "time", "jobs", "in", "pune"], "tags": ["B-JOB_TYPE", "I-JOB_TYPE", "O", "O", "B-LOCATION"]}
+{"text": "jobs in Hyderabad", "intent": "job_search", "tokens": ["jobs", "in", "hyderabad"], "tags": ["O", "O", "B-LOCATION"]}
+{"text": "software developer jobs above 50k", "intent": "job_search", "tokens": ["software", "developer", "jobs", "above", "50", "k"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-SALARY", "I-SALARY"]}
+{"text": "onsite java developer jobs in Chennai", "intent": "job_search", "tokens": ["onsite", "java", "developer", "jobs", "in", "chennai"], "tags": ["B-WORK_MODE", "B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "contract data analyst jobs", "intent": "job_search", "tokens": ["contract", "data", "analyst", "jobs"], "tags": ["B-JOB_TYPE", "B-ROLE", "I-ROLE", "O"]}
+{"text": "i need a full time teacher job", "intent": "job_search", "tokens": ["i", "need", "a", "full", "time", "teacher", "job"], "tags": ["O", "O", "O", "B-JOB_TYPE", "I-JOB_TYPE", "B-ROLE", "O"]}
+{"text": "looking for react developer jobs in Bangalore", "intent": "job_search", "tokens": ["looking", "for", "react", "developer", "jobs", "in", "bangalore"], "tags": ["O", "O", "B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "any accountant openings in Kochi", "intent": "job_search", "tokens": ["any", "accountant", "openings", "in", "kochi"], "tags": ["O", "B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "graphic designer jobs remote", "intent": "job_search", "tokens": ["graphic", "designer", "jobs", "remote"], "tags": ["B-ROLE", "I-ROLE", "O", "B-WORK_MODE"]}
+{"text": "delivery executive jobs in Madurai", "intent": "job_search", "tokens": ["delivery", "executive", "jobs", "in", "madurai"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "python developer jobs with salary above 40000", "intent": "job_search", "tokens": ["python", "developer", "jobs", "with", "salary", "above", "40000"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "O", "O", "B-SALARY"]}
+{"text": "intern software developer jobs in Chennai", "intent": "job_search", "tokens": ["intern", "software", "developer", "jobs", "in", "chennai"], "tags": ["B-JOB_TYPE", "B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "wfh customer support jobs", "intent": "job_search", "tokens": ["wfh", "customer", "support", "jobs"], "tags": ["B-WORK_MODE", "B-ROLE", "I-ROLE", "O"]}
+{"text": "customer support jobs in Delhi", "intent": "job_search", "tokens": ["customer", "support", "jobs", "in", "delhi"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "part time driver jobs", "intent": "job_search", "tokens": ["part", "time", "driver", "jobs"], "tags": ["B-JOB_TYPE", "I-JOB_TYPE", "B-ROLE", "O"]}
+{"text": "full-time nurse jobs in Mumbai", "intent": "job_search", "tokens": ["full", "time", "nurse", "jobs", "in", "mumbai"], "tags": ["B-JOB_TYPE", "I-JOB_TYPE", "B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "sales executive jobs with 25,000 salary", "intent": "job_search", "tokens": ["sales", "executive", "jobs", "with", "25000", "salary"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-SALARY", "O"]}
+{"text": "hybrid software developer jobs in Hyderabad above 8 lakh", "intent": "job_search", "tokens": ["hybrid", "software", "developer", "jobs", "in", "hyderabad", "above", "8", "lakh"], "tags": ["B-WORK_MODE", "B-ROLE", "I-ROLE", "O", "O", "B-LOCATION", "O", "B-SALARY", "I-SALARY"]}
+{"text": "content writer jobs in Pune", "intent": "job_search", "tokens": ["content", "writer", "jobs", "in", "pune"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "electrician jobs", "intent": "job_search", "tokens": ["electrician", "jobs"], "tags": ["B-ROLE", "O"]}
+{"text": "teacher jobs", "intent": "job_search", "tokens": ["teacher", "jobs"], "tags": ["B-ROLE", "O"]}
+{"text": "data analyst jobs", "intent": "job_search", "tokens": ["data", "analyst", "jobs"], "tags": ["B-ROLE", "I-ROLE", "O"]}
+{"text": "java developer jobs above 60000", "intent": "job_search", "tokens": ["java", "developer", "jobs", "above", "60000"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-SALARY"]}
+{"text": "marketing manager jobs in Chennai", "intent": "job_search", "tokens": ["marketing", "manager", "jobs", "in", "chennai"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "remote content writer jobs paying 30k", "intent": "job_search", "tokens": ["remote", "content", "writer", "jobs", "paying", "30", "k"], "tags": ["B-WORK_MODE", "B-ROLE", "I-ROLE", "O", "O", "B-SALARY", "I-SALARY"]}
+{"text": "show freelance graphic designer jobs", "intent": "job_search", "tokens": ["show", "freelance", "graphic", "designer", "jobs"], "tags": ["O", "B-JOB_TYPE", "B-ROLE", "I-ROLE", "O"]}
+{"text": "hr executive jobs in Madurai", "intent": "job_search", "tokens": ["hr", "executive", "jobs", "in", "madurai"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "receptionist jobs", "intent": "job_search", "tokens": ["receptionist", "jobs"], "tags": ["B-ROLE", "O"]}
+{"text": "civil engineer jobs with salary 35000", "intent": "job_search", "tokens": ["civil", "engineer", "jobs", "with", "salary", "35000"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "O", "B-SALARY"]}
+{"text": "find remote python developer jobs", "intent": "job_search", "tokens": ["find", "remote", "python", "developer", "jobs"], "tags": ["O", "B-WORK_MODE", "B-ROLE", "I-ROLE", "O"]}
+{"text": "internship in Bangalore", "intent": "job_search", "tokens": ["internship", "in", "bangalore"], "tags": ["B-JOB_TYPE", "O", "B-LOCATION"]}
+{"text": "part time content writer jobs work from home", "intent": "job_search", "tokens": ["part", "time", "content", "writer", "jobs", "work", "from", "home"], "tags": ["B-JOB_TYPE", "I-JOB_TYPE", "B-ROLE", "I-ROLE", "O", "B-WORK_MODE", "I-WORK_MODE", "I-WORK_MODE"]}
+{"text": "full time accountant jobs in Delhi above 4 lakh", "intent": "job_search", "tokens": ["full", "time", "accountant", "jobs", "in", "delhi", "above", "4", "lakh"], "tags": ["B-JOB_TYPE", "I-JOB_TYPE", "B-ROLE", "O", "O", "B-LOCATION", "O", "B-SALARY", "I-SALARY"]}
+{"text": "delivery executive jobs", "intent": "job_search", "tokens": ["delivery", "executive", "jobs"], "tags": ["B-ROLE", "I-ROLE", "O"]}
+{"text": "nurse jobs in Chennai", "intent": "job_search", "tokens": ["nurse", "jobs", "in", "chennai"], "tags": ["B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "jobs in Madurai above 20000", "intent": "job_search", "tokens": ["jobs", "in", "madurai", "above", "20000"], "tags": ["O", "O", "B-LOCATION", "O", "B-SALARY"]}
+{"text": "on-site electrician jobs in Kochi", "intent": "job_search", "tokens": ["on", "site", "electrician", "jobs", "in", "kochi"], "tags": ["B-WORK_MODE", "I-WORK_MODE", "B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "sales executive jobs", "intent": "job_search", "tokens": ["sales", "executive", "jobs"], "tags": ["B-ROLE", "I-ROLE", "O"]}
+{"text": "react developer jobs in Hyderabad above 70k", "intent": "job_search", "tokens": ["react", "developer", "jobs", "in", "hyderabad", "above", "70", "k"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-LOCATION", "O", "B-SALARY", "I-SALARY"]}
+{"text": "driver jobs in Bangalore with salary 18000", "intent": "job_search", "tokens": ["driver", "jobs", "in", "bangalore", "with", "salary", "18000"], "tags": ["B-ROLE", "O", "O", "B-LOCATION", "O", "O", "B-SALARY"]}
+{"text": "contract civil engineer jobs in Pune", "intent": "job_search", "tokens": ["contract", "civil", "engineer", "jobs", "in", "pune"], "tags": ["B-JOB_TYPE", "B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "customer support jobs hybrid", "intent": "job_search", "tokens": ["customer", "support", "jobs", "hybrid"], "tags": ["B-ROLE", "I-ROLE", "O", "B-WORK_MODE"]}
+{"text": "i want remote jobs in Chennai", "intent": "job_search", "tokens": ["i", "want", "remote", "jobs", "in", "chennai"], "tags": ["O", "O", "B-WORK_MODE", "O", "O", "B-LOCATION"]}
+{"text": "any full time data analyst openings", "intent": "job_search", "tokens": ["any", "full", "time", "data", "analyst", "openings"], "tags": ["O", "B-JOB_TYPE", "I-JOB_TYPE", "B-ROLE", "I-ROLE", "O"]}
+{"text": "teacher vacancy in Mumbai", "intent": "job_search", "tokens": ["teacher", "vacancy", "in", "mumbai"], "tags": ["B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "graphic designer jobs in Delhi", "intent": "job_search", "tokens": ["graphic", "designer", "jobs", "in", "delhi"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "java developer jobs in Madurai", "intent": "job_search", "tokens": ["java", "developer", "jobs", "in", "madurai"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "part time receptionist jobs in Pune", "intent": "job_search", "tokens": ["part", "time", "receptionist", "jobs", "in", "pune"], "tags": ["B-JOB_TYPE", "I-JOB_TYPE", "B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "marketing manager jobs remote", "intent": "job_search", "tokens": ["marketing", "manager", "jobs", "remote"], "tags": ["B-ROLE", "I-ROLE", "O", "B-WORK_MODE"]}
+{"text": "plumber jobs in Chennai", "intent": "job_search", "tokens": ["plumber", "jobs", "in", "chennai"], "tags": ["B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "software developer jobs in Coimbatore", "intent": "job_search", "tokens": ["software", "developer", "jobs", "in", "coimbatore"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "part time accountant jobs in Trichy", "intent": "job_search", "tokens": ["part", "time", "accountant", "jobs", "in", "trichy"], "tags": ["B-JOB_TYPE", "I-JOB_TYPE", "B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "pharmacist jobs in Madurai", "intent": "job_search", "tokens": ["pharmacist", "jobs", "in", "madurai"], "tags": ["B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "remote welder jobs", "intent": "job_search", "tokens": ["remote", "welder", "jobs"], "tags": ["B-WORK_MODE", "B-ROLE", "O"]}
+{"text": "data analyst jobs in Salem above 25000", "intent": "job_search", "tokens": ["data", "analyst", "jobs", "in", "salem", "above", "25000"], "tags": ["B-ROLE", "I-ROLE", "O", "O", "B-LOCATION", "O", "B-SALARY"]}
+{"text": "full time plumber jobs in Coimbatore", "intent": "job_search", "tokens": ["full", "time", "plumber", "jobs", "in", "coimbatore"], "tags": ["B-JOB_TYPE", "I-JOB_TYPE", "B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "teacher jobs in Trichy", "intent": "job_search", "tokens": ["teacher", "jobs", "in", "trichy"], "tags": ["B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "hi find software developer jobs in Chennai", "intent": "job_search", "tokens": ["hi", "find", "software", "developer", "jobs", "in", "chennai"], "tags": ["O", "O", "B-ROLE", "I-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "hello i need part time jobs", "intent": "job_search", "tokens": ["hello", "i", "need", "part", "time", "jobs"], "tags": ["O", "O", "O", "B-JOB_TYPE", "I-JOB_TYPE", "O"]}
+{"text": "python developer internship", "intent": "job_search", "tokens": ["python", "developer", "internship"], "tags": ["B-ROLE", "I-ROLE", "B-JOB_TYPE"]}
+{"text": "nurse jobs above 3 lakh", "intent": "job_search", "tokens": ["nurse", "jobs", "above", "3", "lakh"], "tags": ["B-ROLE", "O", "O", "B-SALARY", "I-SALARY"]}
+{"text": "electrician jobs in Hyderabad", "intent": "job_search", "tokens": ["electrician", "jobs", "in", "hyderabad"], "tags": ["B-ROLE", "O", "O", "B-LOCATION"]}
+{"text": "freelance jobs work from home", "intent": "job_search", "tokens": ["freelance", "jobs", "work", "from", "home"], "tags": ["B-JOB_TYPE", "O", "B-WORK_MODE", "I-WORK_MODE", "I-WORK_MODE"]}
+{"text": "hi", "intent": "greeting", "tokens": ["hi"], "tags": ["O"]}
+{"text": "hello", "intent": "greeting", "tokens": ["hello"], "tags": ["O"]}
+{"text": "hey", "intent": "greeting", "tokens": ["hey"], "tags": ["O"]}
+{"text": "good morning", "intent": "greeting", "tokens": ["good", "morning"], "tags": ["O", "O"]}
+{"text": "good evening", "intent": "greeting", "tokens": ["good", "evening"], "tags": ["O", "O"]}
+{"text": "hi there", "intent": "greeting", "tokens": ["hi", "there"], "tags": ["O", "O"]}
+{"text": "hello assistant", "intent": "greeting", "tokens": ["hello", "assistant"], "tags": ["O", "O"]}
+{"text": "hey there", "intent": "greeting", "tokens": ["hey", "there"], "tags": ["O", "O"]}
+{"text": "good afternoon", "intent": "greeting", "tokens": ["good", "afternoon"], "tags": ["O", "O"]}
+{"text": "hii", "intent": "greeting", "tokens": ["hii"], "tags": ["O"]}
+{"text": "namaste", "intent": "greeting", "tokens": ["namaste"], "tags": ["O"]}
+{"text": "hello good morning", "intent": "greeting", "tokens": ["hello", "good", "morning"], "tags": ["O", "O", "O"]}
+{"text": "help", "intent": "help", "tokens": ["help"], "tags": ["O"]}
+{"text": "what can you do", "intent": "help", "tokens": ["what", "can", "you", "do"], "tags": ["O", "O", "O", "O"]}
+{"text": "how does this work", "intent": "help", "tokens": ["how", "does", "this", "work"], "tags": ["O", "O", "O", "O"]}
+{"text": "how do i search for jobs", "intent": "help", "tokens": ["how", "do", "i", "search", "for", "jobs"], "tags": ["O", "O", "O", "O", "O", "O"]}
+{"text": "can you help me", "intent": "help", "tokens": ["can", "you", "help", "me"], "tags": ["O", "O", "O", "O"]}
+{"text": "how to use this app", "intent": "help", "tokens": ["how", "to", "use", "this", "app"], "tags": ["O", "O", "O", "O", "O"]}
+{"text": "what should i type", "intent": "help", "tokens": ["what", "should", "i", "type"], "tags": ["O", "O", "O", "O"]}
+{"text": "how do i apply", "intent": "help", "tokens": ["how", "do", "i", "apply"], "tags": ["O", "O", "O", "O"]}
+{"text": "what can i ask you", "intent": "help", "tokens": ["what", "can", "i", "ask", "you"], "tags": ["O", "O", "O", "O", "O"]}
+{"text": "i need help", "intent": "help", "tokens": ["i", "need", "help"], "tags": ["O", "O", "O"]}
+{"text": "how does the assistant work", "intent": "help", "tokens": ["how", "does", "the", "assistant", "work"], "tags": ["O", "O", "O", "O", "O"]}
+{"text": "explain how this works", "intent": "help", "tokens": ["explain", "how", "this", "works"], "tags": ["O", "O", "O", "O"]}
+{"text": "what is the weather today", "intent": "unknown", "tokens": ["what", "is", "the", "weather", "today"], "tags": ["O", "O", "O", "O", "O"]}
+{"text": "tell me a joke", "intent": "unknown", "tokens": ["tell", "me", "a", "joke"], "tags": ["O", "O", "O", "O"]}
+{"text": "who won the cricket match", "intent": "unknown", "tokens": ["who", "won", "the", "cricket", "match"], "tags": ["O", "O", "O", "O", "O"]}
+{"text": "i like pizza", "intent": "unknown", "tokens": ["i", "like", "pizza"], "tags": ["O", "O", "O"]}
+{"text": "play some music", "intent": "unknown", "tokens": ["play", "some", "music"], "tags": ["O", "O", "O"]}
+{"text": "what time is it", "intent": "unknown", "tokens": ["what", "time", "is", "it"], "tags": ["O", "O", "O", "O"]}
+{"text": "book a movie ticket", "intent": "unknown", "tokens": ["book", "a", "movie", "ticket"], "tags": ["O", "O", "O", "O"]}
+{"text": "how old are you", "intent": "unknown", "tokens": ["how", "old", "are", "you"], "tags": ["O", "O", "O", "O"]}
+{"text": "recipe for biryani", "intent": "unknown", "tokens": ["recipe", "for", "biryani"], "tags": ["O", "O", "O"]}
+{"text": "translate this to hindi", "intent": "unknown", "tokens": ["translate", "this", "to", "hindi"], "tags": ["O", "O", "O", "O"]}
+{"text": "buy a new phone", "intent": "unknown", "tokens": ["buy", "a", "new", "phone"], "tags": ["O", "O", "O", "O"]}
+{"text": "the sky is blue", "intent": "unknown", "tokens": ["the", "sky", "is", "blue"], "tags": ["O", "O", "O", "O"]}
+{"text":"find a movie","intent":"unknown","tokens":["find","a","movie"],"tags":["O","O","O"]}
+{"text":"good night","intent":"greeting","tokens":["good","night"],"tags":["O","O"]}
+{"text":"hey assistant","intent":"greeting","tokens":["hey","assistant"],"tags":["O","O"]}
+{"text":"show me today's weather","intent":"unknown","tokens":["show","me","today","s","weather"],"tags":["O","O","O","O","O"]}

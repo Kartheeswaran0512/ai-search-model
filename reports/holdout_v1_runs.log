@@ -1,0 +1,2 @@
+2026-10-07T16:46:51 decision-v2 weights bbe45262c87a64c76d1cffbd0a0b896c temperature 0.6980 rules {'min_confidence': 0.7, 'min_margin': 0.5, 'max_unknown_ratio': 1.0}
+2026-10-07T16:47:17 decision-v1 (archived, comparison only) weights 137da97224fdf04528bae736eb53d1b0 temperature 1.0000 rules {'min_confidence': 0.6, 'min_margin': 0.2, 'max_unknown_ratio': 0.5}
