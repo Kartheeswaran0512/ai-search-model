@@ -1,0 +1,32 @@
+{
+  "format_version": 1,
+  "model_type": "decision",
+  "embedding_dim": 16,
+  "attention_dim": 16,
+  "ffn_hidden_dim": 64,
+  "max_length": 128,
+  "labels": [
+    "developer",
+    "tester",
+    "ui_ux",
+    "hr",
+    "other"
+  ],
+  "model_version": "decision-v2",
+  "review_rules": {
+    "min_confidence": 0.7,
+    "min_margin": 0.5,
+    "max_unknown_ratio": 1.0
+  },
+  "temperature": 0.6980337165828197,
+  "calibration": {
+    "temperature_fitted_on": "calibration split (disjoint from early-stopping validation)",
+    "review_rules_chosen_on": "calibration split",
+    "calibration_examples": 55,
+    "calibration_nll_before": 0.33290616681471563,
+    "calibration_nll_after": 0.3012373529038367,
+    "calibration_ece_before": 0.0777936290392673,
+    "calibration_ece_after": 0.10552567624870612,
+    "review_policy": "max coverage with auto accuracy >= 0.95 and >= 20 auto examples"
+  }
+}

@@ -1,0 +1,5 @@
+numpy==2.5.3
+fastapi==0.142.2
+pydantic==2.13.5
+uvicorn==0.54.0
+ollama==0.6.3   # only because api.py imports llm_intent.py

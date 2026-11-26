@@ -1,0 +1,16 @@
+# Versions this project was tested with (Python 3.12).
+
+# Models, training and inference
+numpy==2.5.3
+
+# HTTP API (api.py)
+fastapi==0.142.2
+pydantic==2.13.5
+uvicorn==0.54.0
+
+# LLM intent extraction for POST /search (llm_intent.py); needs a running
+# Ollama server with qwen3:0.6b pulled
+ollama==0.6.3
+
+# Example API client (connector_test.py)
+requests==2.34.2

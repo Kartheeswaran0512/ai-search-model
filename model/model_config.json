@@ -1,0 +1,7 @@
+{
+  "format_version": 1,
+  "embedding_dim": 16,
+  "attention_dim": 16,
+  "ffn_hidden_dim": 64,
+  "max_length": 64
+}
